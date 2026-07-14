@@ -1,0 +1,15 @@
+<rml>
+<head>
+  <link type="text/rcss" href="main_panel.rcss"/>
+</head>
+<body id="body" class="plugin-panel hugs-panel">
+  <div class="panel-shell">
+    <div class="panel-header">
+      <span class="panel-kicker">Hyperspectral Visualisation Using Gaussian Splatting</span>
+      <span class="panel-title">HUGS</span>
+      <span class="panel-note">Visualise hyperspectral features in a Gaussian Splat.</span>
+    </div>
+    <div id="im-root"></div>
+  </div>
+</body>
+</rml>

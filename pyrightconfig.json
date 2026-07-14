@@ -1,0 +1,13 @@
+{
+    "include": [
+        "."
+    ],
+    "extraPaths": [
+        "N:\\04_pipeline\\robert\\LFS\\bin",
+        "C:\\Users\\rl049\\.lichtfeld\\venv\\Lib\\site-packages"
+    ],
+    "pythonVersion": "3.12",
+    "typeCheckingMode": "basic",
+    "venvPath": "C:\\Users\\rl049\\.lichtfeld\\plugins\\specGS",
+    "venv": ".venv"
+}

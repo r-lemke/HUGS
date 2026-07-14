@@ -1,0 +1,30 @@
+[project]
+name = "HUGS"
+version = "0.1.0"
+description = "Hyperspectral Visualisation Using Gaussian Splatting"
+authors = [{name = "Robin Lemke"}]
+dependencies = [
+    "opencv-python-headless>=4.13.0.92",
+    "pycolmap>=4.1.0",
+    "segment-anything>=1.0",
+    "torch==2.11.0+cu128",
+]
+
+[tool.lichtfeld]
+hot_reload = true
+plugin_api = ">=1,<2"
+lichtfeld_version = ">=0.4.2"
+required_features = []
+
+# ── torch from PyTorch's CUDA 12.8 index (Blackwell / RTX 50-series sm_120) ────
+# The +cu128 build is not on PyPI, so uv is told to pull `torch` from the
+# dedicated index below instead of the default. `explicit = true` means this
+# index is used ONLY for packages explicitly mapped to it (torch), so every
+# other dependency still resolves from PyPI as normal.
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
